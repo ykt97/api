@@ -1,0 +1,50 @@
+{
+  "name": "magpie-plugin-penguin-go",
+  "version": "0.1.10",
+  "description": "Penguin Go (go.penguin.ooo) Magpie / Agent2API script plugin: MMSP-to-OpenAI translation, browser/Cookie/API Key sign-in, balance, daily check-in, and auto API key provisioning.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "lib",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "penguin-go",
+    "mmsp",
+    "checkin"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codeXz001/magpie-plugin-penguin-go.git"
+  },
+  "homepage": "https://github.com/codeXz001/magpie-plugin-penguin-go#readme",
+  "bugs": {
+    "url": "https://github.com/codeXz001/magpie-plugin-penguin-go/issues"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "magpie": {
+    "name": "Penguin Go",
+    "summary": {
+      "zh": "接入 Penguin Go（MMSP 协议转 OpenAI 兼容流），支持浏览器一键登录、Cookie 导入或 API Key 登录，支持余额/Google 额度展示与每日签到。",
+      "en": "Penguin Go provider via MMSP-to-OpenAI translation, supporting browser login, cookie import, API key sign-in, balance/Google credit reporting, and daily check-in."
+    },
+    "maxConcurrency": 6
+  }
+}
